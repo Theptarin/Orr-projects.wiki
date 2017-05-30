@@ -1,1 +1,3 @@
-Welcome to the Orr-projects wiki!
+Welcome to the Orr-projects wiki ! (Content is in Thai.)
+
+โครงการนี้มีวัตถุประสงค์เพื่อสร้างเฟรมเวิร์ค(framework)สำหรับการพัฒนาเว็บแอพพิลเคชั่น(web application)ที่สามารถทำงานเกี่ยวกับฐานข้อมูล มีระบบสิทธิ์การเข้าใช้ข้อมูล ระบบจัดการความหมายของข้อมูล และอื่นๆ 
